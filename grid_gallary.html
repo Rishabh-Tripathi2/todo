@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      .childBox {
+        background-color: bisque;
+        /* margin: 2px; */
+        text-align: center;
+        font-size: 50px;
+      }
+    .container h2{
+            height: 50px;
+            background-image: linear-gradient(135deg,rgb(215, 113, 30), rgb(198, 91, 137),rgba(137, 156, 77, 0.724));
+            text-align: center;
+      }
+      .gallary {
+        display: grid;
+        grid-template-columns: repeat(4, 200px);
+        justify-content: center;
+        gap: 2px;
+      }
+      .items{
+        width: 100%;
+        height:100%;
+      }
+      .gallary .items:nth-child(1), .gallary .items:nth-child(6){
+            
+            grid-row:  span 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>MY GALLARY</h2>
+      <div class="gallary">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRm0mclj1Vg4fMrjWdcjgcCHx6ardzpKr_vqKEFwwAdw&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_c9WIrTMTQZXtbmfr_AuQYvk1D8QM6fifG0wystVY3Q&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaLenmaMNZd6uKSpBIwrYQ2n3D2ZRxoDQ7M2CTWu7VPQ&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKbuaMZ-ik3b565Atzavk78x65UJ5LNPvB3FRKpEgPg&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoMDZY0Dugl1LN9mSZY01xoTadj2HA6KqC6zMX9aIY2A&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWBn_0r0cdGxxTZuQ9Li1Oc8M86YPBaiObSij1nFSo-g&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzGldd__xoPNdlrpwPUpwnqqmlSJwNfG0pJYbkzfU40w&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDkWTHOvvw74fXq13M1KAycSX3Xmr0e-CZxqR8JAbKXA&s=10"
+          alt=""
+          class="items"
+        /><img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV1nk2ZqirsMS6uXNMizbsU44h2xQR93Cbo0XPjm4gow&s=10"
+          alt=""
+          class="items"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHO1Xd7WPLWeMdCy8RnEPF-OSkwLuVdJLbs9pW10J8Ew&s=10"
+          alt=""
+          class="items"
+        />
+      </div>
+    </div>
+  </body>
+</html>
